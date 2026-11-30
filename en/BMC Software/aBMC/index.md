@@ -21,6 +21,7 @@
 - [Sub-Board Network Management](subNetwork.md)
 - [Sub-Board Communication Management](subComm.md)
 - [Sub-Board Serial Collection](subSerialCollection.md)
+- [Switch Management](switchManagement.md)
 
 # FAQ|Troubleshooting
 - [About Access](FAQ_Access.md)
