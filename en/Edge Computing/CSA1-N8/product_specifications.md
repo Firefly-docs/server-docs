@@ -10,6 +10,7 @@
 | **USB** | 2 USB 3.0 ports |
 | **Network Interfaces** | - 2 × 10 Gbps SFP+ shared network ports<br/>- 1 × 10/100/1000 Mbps RJ45 shared network port |
 | **Expansion Hard Drive** | 1 × 3.5-inch/2.5-inch SATA3.0 SSD drive bay (hot-swappable; the BMC can operate the drive directly, and compute sub-nodes can indirectly access the drive through the network sharing provided by the BMC) |
+| **M.2 Expansion Hard Drive** | M.2 2230 NVMe SSD (installation is supported only on the daughter board) |
 | **Indicators and Buttons** | - 8 compute node system indicators<br/>- 1 BMC system indicator |
 | **Fans** | 6 redundant fans |
 | **System Management** | - Adapted to the aBMC management system (supports Redfish, VNC, NTP, advanced monitoring, and virtual media)<br/>- 1 × 10/100/1000 Mbps RJ45 management network port |

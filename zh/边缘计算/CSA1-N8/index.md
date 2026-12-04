@@ -4,6 +4,7 @@
 - [规格和组件](product_specifications.md)
 # 安装与登录
 - [服务器安装](start_server_installation.md)
+- [SSD 安装](start_server_ssd_installation.md)
 - [电源操作](start_server_power.md)
 - [状态识别](start_server_status.md)
 - [网络接线方式](start_server_network.md)

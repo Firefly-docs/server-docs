@@ -10,6 +10,7 @@
 | **USB** | 2 USB 3.0 ports |
 | **Network Interfaces** | - 2 × 10 Gbps SFP+ shared network ports<br/>- 2 × 10/100/1000 Mbps RJ45 shared network ports |
 | **Expansion Hard Drive** | 1 × 3.5-inch/2.5-inch SATA3.0 SSD drive bay (hot-swappable; the BMC can operate the drive directly, and compute sub-nodes can indirectly access the drive through the network sharing provided by the BMC) |
+| **M.2 Expansion Hard Drive** | M.2 2280 NVMe SSD (can be installed on both the daughter board and the BMC with the same specification; for CSB1-1684X models, installation is supported only on the BMC) |
 | **Serial Interfaces** | - 1 × RS232 DB9 interface<br/>- 1 × RS485 DB9 interface |
 | **Console Interface** | 1 × RJ45 Console interface for debugging |
 | **Indicators and Buttons** | - 1 UID button/indicator<br/>- 1 POWER button/indicator<br/>- 10 compute node system indicators<br/>- 2 SFP+ indicators<br/>- 1 switch indicator<br/>- 1 BMC system indicator |
