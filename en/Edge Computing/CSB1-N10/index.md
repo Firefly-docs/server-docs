@@ -4,6 +4,7 @@
 - [Specifications](product_specifications.md)
 # Installation and Login
 - [Server Installation](start_server_installation.md)
+- [SSD Installation](start_server_ssd_installation.md)
 - [Power Operations](start_server_power.md)
 - [Status Indicators](start_server_status.md)
 - [Server Serial Port](start_server_serial.md)
