@@ -6,23 +6,47 @@ Records updates to the entire Wiki documentation site, summarized by month.
 
 | Batch | Highlights |
 | --- | --- |
-| [2026.11](#202611) | Quick Start page; Wiki framework restructure; system support merge |
+| [2026.12](#202612) | CSA1-N8/CSB1-N10 SSD installation docs; M.2 expansion drive specifications |
+| [2026.11](#202611) | Quick Start page; Wiki framework restructure; aBMC manual added to product manuals; switch management; system support merge |
 | [2026.10](#202610) | aBMC release notes and installation guide; network isolation/sharing cases; CSA1 power and troubleshooting |
 | [2026.09](#202609) | K3s documentation; log collection; troubleshooting; product renaming |
 | [2026.08](#202608) | Redfish API documentation; BMC upgrade and power operations; product docs |
 | [2026.07](#202607) | Initial documentation site; aBMC manual and English version |
+
+## 2026.12
+
+**Added**
+
+- New "SSD Installation" documents for the CSA1-N8 and CSB1-N10, covering M.2 NVMe SSD locations, disassembly/assembly steps, and precautions (Product Manuals)
+- M.2 expansion drive specifications added to the product specification tables: the CSA1-N8 supports M.2 2230 NVMe (daughter board only), and the CSB1-N10 supports M.2 2280 NVMe (both the BMC and the daughter board; CSB1-1684X BMC only) (Product Manuals)
+
+**Changed**
+
+- Added an SSD Installation entry to the "Installation and Login" group in the product manuals (Product Manuals)
 
 ## 2026.11
 
 **Added**
 
 - New Quick Start page with "Find by Task" and "First Time Setup" entries (Product Manuals)
+- New aBMC page customization guide, supporting custom logos, product names, and images on the login and management pages (aBMC)
+- New aBMC configuration file guide, covering the file location, structure, and field descriptions (aBMC)
+- New aBMC switch management documentation, covering port configuration, VLAN, SVI, Trunk, and terminal operations (aBMC)
+- Product manuals now include an aBMC user manual chapter, covering installation, general settings, device overview, power messages, firmware upgrade, time management, disk management, port forwarding, sub-board boot policy, thermal management, casting, file sharing, BMC/sub-board network, sub-board communication, sub-board serial collection, access FAQ, and release notes (Product Manuals / aBMC)
 
 **Changed**
 
 - Wiki framework restructured: product manual navigation now uses Product Guide, Installation and Login, Usage and Maintenance, Application Cases, Development and Upgrade, and Release Notes (Product Manuals)
 - Release Notes group now includes an aBMC Release Notes entry, so customers can choose Wiki or aBMC release notes from the group page (Product Manuals)
 - System Support List merged into the "Get the SDK and System Support" page (Product Manuals)
+- Quick Start page: added chip selection/preferences, server features, and cloud phone images and descriptions, and improved headings and tables (Product Manuals)
+- CSA1-N8 network sharing guide restructured, with BMC/sub-board network sharing diagrams added and layout adjusted (Product Manuals)
+- Port forwarding documentation adapted to the new management UI, with updated steps and screenshots (aBMC)
+- aBMC release notes updated with v3.2.4 (aBMC)
+
+**Fixed**
+
+- Fixed broken links and naming conflicts on the Quick Start page (Product Manuals)
 
 ## 2026.10
 
