@@ -11,12 +11,16 @@
 
 
 
-<CodeBlockTabs defaultValue="BMC">
+<CodeBlockTabs defaultValue="energy-efficient">
     <CodeBlockTabsList>
+        <CodeBlockTabsTrigger value="energy-efficient">高能效</CodeBlockTabsTrigger>
         <CodeBlockTabsTrigger value="BMC">BMC</CodeBlockTabsTrigger>
         <CodeBlockTabsTrigger value="L3_netword">内置3层网络</CodeBlockTabsTrigger>
     </CodeBlockTabsList>
 
+    <CodeBlockTab value="energy-efficient">
+    ![View Udev information](../../../servers_img/common/introduction/feature_ARM_Array_Server.png)
+    </CodeBlockTab>
 
     <CodeBlockTab value="BMC">
     ![feature_BMC](../../../servers_img/common/introduction/feature_BMC.png)
@@ -35,6 +39,7 @@
         <CodeBlockTabsTrigger value="edge-AI-infer">AI边缘推理</CodeBlockTabsTrigger>
         <CodeBlockTabsTrigger value="transcode">编码转码</CodeBlockTabsTrigger>
         <CodeBlockTabsTrigger value="cloud-phone">云手机</CodeBlockTabsTrigger>
+        <CodeBlockTabsTrigger value="RISC-V">RISC-V</CodeBlockTabsTrigger>
     </CodeBlockTabsList>
 
     <CodeBlockTab value="transcode">
@@ -101,6 +106,9 @@
     ![Select the source and target devices for Multi Control](../../../aBMC_img/v3.0/casting_img/05-multi-control-source-target-en-steps-v3.png)
     </CodeBlockTab>
 
+    <CodeBlockTab value="RISC-V">
+    服务器支持安装 Spacemit K3 ，用户可以
+    </CodeBlockTab>
 </CodeBlockTabs>
 
 
